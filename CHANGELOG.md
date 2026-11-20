@@ -1,5 +1,51 @@
 # Changelog
 
+## v2.34.0-r1
+
+Google Antigravity（デスクトップ版）の画面UIおよびAI応答を包括的に日本語化するパッチツールです。
+
+> **【注意】** 本ツールは Google 公式のツールではなく、非公式の有志製パッチ（Unofficial Patch）です。
+
+- **対応バージョン**: **Google Antigravity v2.34.0 まで動作確認・対応済み**
+- **配布形態**: ZIPアーカイブ配布（ソース非公開・スタンドアロン実行形式）
+
+---
+
+**■ 今回の更新内容 (v2.34.0-r1)**
+- **「設定」>「モデル」>「Orchestrator Settings」およびモデル選択メニューの日本語化**:
+  - **オーケストレーター設定（Orchestrator Settings）**: セクション見出し・サブタイトル、「Orchestrator Model」→「オーケストレーターモデル」、「Executor Model」→「エグゼキューターモデル」、およびそれぞれの詳細説明文を日本語化
+  - **モデル選択メニューの Orchestrator 行＆思考レベル**: 「Orchestrator」→「オーケストレーター」、「The Orchestrator's own planner」→「オーケストレーター独自のプランナー」、「New」タグ説明、思考レベル（「Thinking effort」→「思考レベル」、「Extra」→「特高」、「Max」→「最高」、「Minimal」→「最小」）を日本語化
+  - **利用状況・クレジット表記の追加対応**: 複合リセット表示（「5時間利用枠・2時間30分後にリセット」「1分未満でリセット」等）、Enterprise 向け案内、「アクティビティを見る」「AIクレジットを追加購入」等に対応
+- **「設定」>「一般」内の未日本語化項目を網羅対応**:
+  - **入力ボックス（Input Box）セクション**: 「Input Box」→「入力ボックス」、「Queued messages」→「待機メッセージ」、「Send message」の選択肢説明（Enter / Ctrl+Enter / Cmd+Enter）・「Enter to send」→「Enter キーで送信」・ショートカットツールチップ（「Enter で直ちに送信」「Alt+Enter でターン終了後に送信」等）を日本語化
+  - **権限設定の表記変更（Sentence case 化）および新規項目対応**: 「This computer」→「このコンピュータ」、「Permission Details」→「権限の詳細」、「Security preset」→「セキュリティプリセット」、「Tool permissions」→「ツール権限」、「File access rules」→「ファイルアクセスルール」、「Network access rules」→「ネットワークアクセスルール」、「Terminal commands」→「ターミナルコマンド」、「Commands outside sandbox」→「サンドボックス外のコマンド」、「MCP tools」→「MCPツール」、各種ファイル・ネットワーク・コマンド・サンドボックス設定項目＆詳細説明を日本語化
+  - **詳細設定・音声モード**: 「Command setup script」→「コマンドセットアップスクリプト」（検証ステータス含む）、「New conversation button」→「「新しい会話」ボタン」、音声ピッカー内の Gemini Live 注記・声質説明、Labs / ワークスペース詳細設定を日本語化
+- **「設定」>「ブラウザ」・その他新項目の日本語化とエンジン安全性強化**:
+  - 閲覧データ管理（「Browsing Data」→「閲覧データ」、「Cookies by Site」→「サイト別の Cookie」、「Clear Browsing Data?」確認ダイアログ）やブラウザエージェント有効化設定等を日本語化（計 1,084 エントリ）
+  - 部分一致翻訳時の単語境界保護を導入し、未登録文言への途中誤爆（「メッセージを送信s」等）を防止
+  - Antigravity v2.34.0 で追加された内部通信／ドライバ系ファイル（`dist/catcherPreload.js`, `dist/browserStream/`, `dist/actuator/`, `dist/computerActuator/`, `dist/desktopHost/`, `dist/vendor/` 等）を静的置換から保護
+
+---
+
+**■ 適用方法（インストール）**
+1. Google Antigravity を完全に終了します。
+2. 配布用 ZIP アーカイブを展開（解凍）します。
+3. フォルダ内にある **`install.bat`** をダブルクリックして実行します。
+4. 適用完了メッセージが表示されたら、Google Antigravity を起動してください。
+
+---
+
+**■ 解除方法（アンインストール・復元）**
+1. Google Antigravity を完全に終了します。
+2. フォルダ内にある **`uninstall.bat`** をダブルクリックして実行します。
+3. 初回適用時に作成された原本バックアップから、公式の純正状態（英語）へ安全に完全復元されます。
+
+---
+
+**■ 注意事項**
+- **本体アップデート時の再適用**:
+  Google Antigravity 本体がアップデートされた場合、パッチが上書きされて英語表示に戻ります。その際は、Antigravity を終了して再度手動で **`install.bat`** を実行して適用し直してください。
+
 ## v2.31.2-r1
 
 Google Antigravity（デスクトップ版）の画面UIおよびAI応答を包括的に日本語化するパッチツールです。
