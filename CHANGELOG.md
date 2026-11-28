@@ -1,5 +1,54 @@
 # Changelog
 
+## v2.36.0-r1
+
+Google Antigravity（デスクトップ版）の画面UIおよびAI応答を包括的に日本語化するパッチツールです。
+
+> **【注意】** 本ツールは Google 公式のツールではなく、非公式の有志製パッチ（Unofficial Patch）です。
+
+- **対応バージョン**: **Google Antigravity v2.36.0 まで動作確認・対応済み**
+- **配布形態**: ZIPアーカイブ配布（ソース非公開・スタンドアロン実行形式）
+
+---
+
+**■ 今回の更新内容 (v2.36.0-r1)**
+- **v2.36.0「設定」画面における表記変更（Sentence case 化）への全面対応**:
+  - **「外観」タブ**: 「Conversation steps」→「会話の実行ステップ」、「Conversation width」→「会話パネルの幅」、「Markdown artifact width」→「Markdown アーティファクトの幅」、「Context and quota indicator」→「コンテキスト・利用枠インジケーター」、「Terminal placement」→「ターミナルの配置」、「Custom context menus」→「カスタムコンテキストメニュー」、「Screen reader mode」→「スクリーンリーダーモード」、「Reset to preset」→「プリセットに戻す」、コントラスト比警告等を日本語化
+  - **「アプリケーション」タブ**: サブタイトル「Antigravity アプリの設定を管理します。」、「Prevent sleep」→「スリープ防止」、「Keep in menu bar」→「メニューバーに常駐」、「Automatic check for updates」→「更新プログラムを自動的に確認」、「Notification settings」→「通知設定」、およびリモートコントロール（「Device name」→「デバイス名」、QRコード案内・リンクコピー等）を日本語化
+  - **「ブラウザ」タブ**: 「Browsing data」→「閲覧データ」、「Enable browser agent」→「ブラウザエージェントを有効化」、「Browser JavaScript execution policy」→「ブラウザ JavaScript 実行ポリシー」、「Browser actuation rules」→「ブラウザ操作ルール」、サイト別 Cookie ダイアログ説明文・件数表示等を日本語化
+  - **「アカウント」タブ**: 「Enable telemetry」→「テレメトリを有効化」、「Marketing emails」→「マーケティングメール」、「Your plan: …」→「ご利用のプラン: …」、「Google One referral」→「Google One 紹介プログラム」、「Invite a Friend」→「友だちを招待」、「Delete all Remote Agents data」→「リモートエージェントのデータをすべて削除」（確認ダイアログ含む）、ライセンス選択・認証案内等を日本語化
+- **v2.36.0 新設設定機能・各タブ細部の網羅的日本語化**:
+  - **設定検索バー（Settings Search）**: 左サイドバー新設の「Search settings」→「設定を検索」、検索結果パンくず（「一般 › 入力ボックス」等の動的変換）、一致なしメッセージ、下部バージョン詳細コピーを日本語化
+  - **「一般」タブ（音声入力言語・プラグイン権限・詳細設定）**:
+    - 音声モード内の新項目「Dictation languages」→「音声入力の言語」、自動検出・優先言語ピッカー（言語名・検索欄・並び替え案内）、音声ピッカー・録音データ削除モーダルを日本語化
+    - ツール権限内の新項目「Plugin permissions」→「プラグインの権限」（許可済み一覧・一括取り消しモーダル・標準搭載権限表示）およびターミナル自動実行・サンドボックス・Best of N の各詳細説明文を日本語化
+  - **「モデル」タブ**: 「Plan」セクション見出しを「プラン」に改善、「Your plan: …」→「ご利用のプラン: …」、「Enable AI credit overages」→「AIクレジットの超過利用を有効化」、「Available AI credits: …」→「利用可能なAIクレジット: …」、および Orchestrator Settings 新設の「Model selection」→「モデル選択」（デフォルト／カスタム切り替え説明・「デフォルト (Gemini Pro)」）を日本語化
+  - **「環境」（Environment / Credentials）新設タブ**: リモート環境向けの「Environment variables」（環境変数）および「Network secrets」（ネットワークシークレット）の一覧・追加／置換／削除ダイアログ・`.env` 貼り付け解析・バリデーション文言を日本語化
+  - **「ショートカット」・「カスタマイズ」・「実行中」・「フィードバック」**: 新規ショートカット項目（サイド質問、プロンプト移動、サイドバー項目1〜9、SSH接続／停止、ピン留め／解除、ショートカット記録・競合表示）、カスタマイズ（フック管理 `Hooks`、MCPサーバー管理、トークン使用量内訳）、実行中プロセス管理、フィードバック送信フォームの詳細項目を日本語化
+- **v2.36.0 内部ドライバ／ウィンドウ制御ファイルの保護強化**:
+  - `dist/appChannel.js`、`dist/customWindowControls.js`、`dist/computer/` 配下（`idleProbe.js`, `permissionGuide.js` 等）を静的文字列置換から保護し、安全性を維持
+
+---
+
+**■ 適用方法（インストール）**
+1. Google Antigravity を完全に終了します。
+2. 配布用 ZIP アーカイブを展開（解凍）します。
+3. フォルダ内にある **`install.bat`** をダブルクリックして実行します。
+4. 適用完了メッセージが表示されたら、Google Antigravity を起動してください。
+
+---
+
+**■ 解除方法（アンインストール・復元）**
+1. Google Antigravity を完全に終了します。
+2. フォルダ内にある **`uninstall.bat`** をダブルクリックして実行します。
+3. 初回適用時に作成された原本バックアップから、公式の純正状態（英語）へ安全に完全復元されます。
+
+---
+
+**■ 注意事項**
+- **本体アップデート時の再適用**:
+  Google Antigravity 本体がアップデートされた場合、パッチが上書きされて英語表示に戻ります。その際は、Antigravity を終了して再度手動で **`install.bat`** を実行して適用し直してください。
+
 ## v2.34.0-r1
 
 Google Antigravity（デスクトップ版）の画面UIおよびAI応答を包括的に日本語化するパッチツールです。

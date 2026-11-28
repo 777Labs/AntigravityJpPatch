@@ -1,6 +1,6 @@
 {
   "name": "antigravity-ja",
-  "version": "2.34.0-r1",
+  "version": "2.36.0-r1",
   "description": "Google Antigravity 完全日本語化パッチ（Antigravity-JP-Patcher）",
   "type": "module",
   "main": "src/index.js",
